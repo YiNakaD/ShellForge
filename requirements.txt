@@ -1,0 +1,9 @@
+colorama==0.4.6
+numpy==1.26.3
+scikit-learn==1.5.1
+torch==2.1.2
+tqdm==4.66.4
+transformers==4.28.0
+tree-sitter==0.25.2
+tree-sitter-php==0.24.1
+wandb==0.22.1
